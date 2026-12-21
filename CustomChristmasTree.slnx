@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CustomChristmasTree.Logic/CustomChristmasTree.Logic.csproj" />
+  <Project Path="CustomChristmasTree.Tests/CustomChristmasTree.Tests.csproj" />
+</Solution>
